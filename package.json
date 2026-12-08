@@ -17,6 +17,6 @@
     "prisma": "6.19.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.2"
+    "@types/node": "^26.6.11"
   }
 }
