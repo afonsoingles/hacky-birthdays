@@ -7,7 +7,7 @@ Birthday messages are sent at 9AM in your timezone.
 
 ### Run this locally
 1. Start by cloning the repo.
-`git clone https://gith.com/afonsoingles/hacky-birthdays``
+`git clone https://gith.com/afonsoingles/hacky-birthdays`
 2. Install the dependencies
 `npm install`
 3. Fill in the envs!
